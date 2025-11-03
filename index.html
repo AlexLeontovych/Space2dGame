@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="http://unpkg.com/tone"></script>
+    <script type="module" src="gsapAnimations.js"></script>
+    <script type="module" src="game.js"></script>
+    <script type="module" src="bgAnimation.js"></script>
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <div id="startScreenText">
+        <p id="startScreenTitle">Are you ready to fight?</p>
+        <a id="restartButton" class="button">RESTART GAME</a>
+        <a id="muteButton" class="muteButton">
+            <img src="assets/images/unmute.png" alt="mute">
+        </a>
+        <a id="unmuteButton" class="unmuteButton">
+            <img src="assets/images/mute.png" alt="unmute">
+            </a>
+    </div>
+    <div id='spaceBackground'>
+        <canvas id="space"></canvas>
+      <a id="startButton">START GAME</a>
+      </div>
+    <div id="app"></div>
+</body>
+</html>
