@@ -1,6 +1,6 @@
+import * as Tone from 'https://cdn.skypack.dev/tone@14.8.49'
 import { Application, Assets, Sprite, Container, Text, Graphics } from 'https://cdn.jsdelivr.net/npm/pixi.js@8/dist/pixi.mjs'
 import { bgSound, winSound, shootSound, loseRoundSound } from './main.js'
-
 
 const keys = { ArrowLeft:false, ArrowRight:false, Space:false }
 const speedAsteroids = 0.5;
@@ -548,3 +548,4 @@ function startTimer() {
       initGame()
     }, 1000)
   })
+
